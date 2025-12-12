@@ -1,0 +1,14 @@
+C:\Users\445616624\Documents\atividade12.12\bin\Debug\net8.0\atividade12.12.exe
+C:\Users\445616624\Documents\atividade12.12\bin\Debug\net8.0\atividade12.12.deps.json
+C:\Users\445616624\Documents\atividade12.12\bin\Debug\net8.0\atividade12.12.runtimeconfig.json
+C:\Users\445616624\Documents\atividade12.12\bin\Debug\net8.0\atividade12.12.dll
+C:\Users\445616624\Documents\atividade12.12\bin\Debug\net8.0\atividade12.12.pdb
+C:\Users\445616624\Documents\atividade12.12\obj\Debug\net8.0\atividade12.12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\445616624\Documents\atividade12.12\obj\Debug\net8.0\atividade12.12.AssemblyInfoInputs.cache
+C:\Users\445616624\Documents\atividade12.12\obj\Debug\net8.0\atividade12.12.AssemblyInfo.cs
+C:\Users\445616624\Documents\atividade12.12\obj\Debug\net8.0\atividade12.12.csproj.CoreCompileInputs.cache
+C:\Users\445616624\Documents\atividade12.12\obj\Debug\net8.0\atividade12.12.dll
+C:\Users\445616624\Documents\atividade12.12\obj\Debug\net8.0\refint\atividade12.12.dll
+C:\Users\445616624\Documents\atividade12.12\obj\Debug\net8.0\atividade12.12.pdb
+C:\Users\445616624\Documents\atividade12.12\obj\Debug\net8.0\atividade12.12.genruntimeconfig.cache
+C:\Users\445616624\Documents\atividade12.12\obj\Debug\net8.0\ref\atividade12.12.dll
